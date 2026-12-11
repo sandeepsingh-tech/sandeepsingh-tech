@@ -35,7 +35,7 @@
   <a href="https://linkedin.com/in/sandeepsingh-vision" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:chamberlaw71@gmail.com">
+  <a href="mailto:echomatelabs@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://wa.me/917874686164?text=Hi%20Sandeep,%20saw%20your%20profile%20and%20wanted%20to%20connect!" target="_blank">
