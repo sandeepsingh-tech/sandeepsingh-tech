@@ -58,30 +58,23 @@ I bridge **10+ years of 24×7 digital operations leadership** with **hands-on fu
 
 ## 🏗️ Featured Ecosystems
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 Hivemart.in Ecosystem</h3>
-      <p><em>Lead Systems Architect & Full-Stack Developer</em></p>
-      <ul>
-        <li><strong>Storefront:</strong> Custom Shopify OS 2.0 themes with zero-dependency Liquid, CSS3, & vanilla JS.</li>
-        <li><strong>Multi-Vendor Portal:</strong> Custom Seller Portal backed by Supabase Edge Functions & HMAC-SHA256 signing.</li>
-        <li><strong>Mobile App:</strong> Cross-platform FlutterFlow + Dart app on Google Play with native Shopify OAuth 2.0 PKCE.</li>
-        <li><strong>Automation:</strong> Python + GraphQL pipelines managing 7,000+ SKUs & Zoho Books GST accounting sync.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎙️ Project EchoMate (Echomate Labs)</h3>
-      <p><em>Founder & AI Systems Builder</em></p>
-      <ul>
-        <li><strong>Voice-First AI:</strong> Context-aware English fluency & confidence coaching with browser & mobile sandboxes.</li>
-        <li><strong>Multi-LLM Router:</strong> Shared Supabase Edge Function cascading across Gemini, Groq, Mistral, xAI, & Cloudflare AI.</li>
-        <li><strong>Episodic Memory:</strong> Dual-tier PostgreSQL memory distillation & server-driven Living Stories engine.</li>
-        <li><strong>Scenario Studio:</strong> Dynamic roleplay escalation, document deep-dives, and answer coaching.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### 🛒 Hivemart.in Ecosystem
+> **Lead Systems Architect & Full-Stack Developer**
+
+- **Storefront:** Custom Shopify OS 2.0 themes with zero-dependency Liquid, CSS3, & vanilla JS.
+- **Multi-Vendor Portal:** Custom Seller Portal backed by Supabase Edge Functions & HMAC-SHA256 signing.
+- **Mobile App:** Cross-platform FlutterFlow + Dart app on Google Play with native Shopify OAuth 2.0 PKCE.
+- **Automation:** Python + GraphQL pipelines managing 7,000+ SKUs & Zoho Books GST accounting sync.
+
+<br/>
+
+### 🎙️ Project EchoMate (Echomate Labs)
+> **Founder & AI Systems Builder**
+
+- **Voice-First AI:** Context-aware English fluency & confidence coaching with browser & mobile sandboxes.
+- **Multi-LLM Router:** Shared Supabase Edge Function cascading across Gemini, Groq, Mistral, xAI, & Cloudflare AI.
+- **Episodic Memory:** Dual-tier PostgreSQL memory distillation & server-driven Living Stories engine.
+- **Scenario Studio:** Dynamic roleplay escalation, document deep-dives, and answer coaching.
 
 ---
 
