@@ -1,6 +1,7 @@
 <!-- Header Banner -->
+<!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Sandeep%20Singh&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Lead%20Systems%20Architect%20%7C%20Full-Stack%20%26%20AI%20Systems%20Builder&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Sandeep%20Singh&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Lead%20Systems%20Architect%20%7C%20Full-Stack%20and%20AI%20Systems%20Builder&descAlignY=60&descSize=18" width="100%" />
 </div>
 
 <!-- Animated Typing Subtitle -->
@@ -113,13 +114,15 @@ I bridge **10+ years of 24×7 digital operations leadership** with **hands-on fu
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sandeepsingh-tech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="Sandeep's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeepsingh-tech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A" alt="Top Languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sandeepsingh-tech&theme=tokyonight" alt="Sandeep's GitHub Stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sandeepsingh-tech&theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=sandeepsingh-tech&theme=tokyonight&hide_border=true&background=0F172A" alt="GitHub Streak" />
 </div>
+
+
 
 <!-- Footer Banner -->
 <div align="center">
