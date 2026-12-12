@@ -1,45 +1,41 @@
-<!-- Header Banner -->
-<!-- Header Banner -->
+<!-- Header Banner (Neon Cyber Gradient) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Sandeep%20Singh&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Lead%20Systems%20Architect%20%7C%20Full-Stack%20and%20AI%20Systems%20Builder&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:06B6D4,50:7C3AED,100:EC4899&height=165&section=header&text=Sandeep%20Singh&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Lead%20Systems%20Architect%20%7C%20Full-Stack%20and%20AI%20Systems%20Builder&descAlignY=66&descSize=16" width="100%" />
 </div>
 
-<!-- Animated Typing Subtitle -->
+<!-- Animated Typing Subtitle (Electric Cyan Neon) -->
 <div align="center">
-  <a href="https://sandeepsingh-tech.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Architecting+Scalable+E-Commerce+Ecosystems;Building+Database-First+AI+%26+Voice+Platforms;Shopify+OS+2.0+%E2%80%A2+Supabase+%E2%80%A2+FlutterFlow;10%2B+Years+Leading+24x7+Digital+Operations" alt="Typing SVG" />
+  <a href="https://sandeepsingh-tech.github.io/">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=Architecting+Scalable+E-Commerce+Ecosystems;Building+Database-First+AI+%26+Voice+Platforms;Shopify+OS+2.0+%E2%80%A2+Supabase+%E2%80%A2+FlutterFlow;10%2B+Years+Leading+24x7+Digital+Operations" alt="Typing SVG" />
   </a>
 </div>
-
-<br/>
 
 <!-- Quick Navigation Bar -->
 <div align="center">
   <p>
-    <a href="#-about-me"><strong>About</strong></a> •
-    <a href="#-featured-ecosystems"><strong>Ecosystems</strong></a> •
-    <a href="#-tech-stack"><strong>Tech Stack</strong></a> •
-    <a href="#-open-source-toolkit"><strong>Open Source</strong></a> •
-    <a href="#-github-analytics"><strong>Analytics</strong></a>
+    <a href="#-about-me"><strong>About</strong></a> &nbsp;⚡&nbsp;
+    <a href="#-featured-ecosystems"><strong>Ecosystems</strong></a> &nbsp;⚡&nbsp;
+    <a href="#-live-links"><strong>Live Links</strong></a> &nbsp;⚡&nbsp;
+    <a href="#-tech-stack"><strong>Tech Stack</strong></a>
   </p>
 </div>
 
-<!-- Social & Action Badges -->
+<!-- Social & Action Badges (Neon Spectrum Accent) -->
 <div align="center">
-  <a href="https://sandeepsingh-tech.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" />
+  <a href="https://sandeepsingh-tech.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0B0F19?style=for-the-badge&logo=googlechrome&logoColor=00F5D4" alt="Portfolio" />
   </a>
-  <a href="https://echomatelabs.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Echomate%20Labs-1E1B4B?style=for-the-badge&logo=sparkles&logoColor=A78BFA" alt="Echomate Labs" />
+  <a href="https://echomatelabs.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Echomate%20Labs-0B0F19?style=for-the-badge&logo=sparkles&logoColor=C084FC" alt="Echomate Labs" />
   </a>
   <a href="https://linkedin.com/in/sandeepsingh-vision" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0B0F19?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
   <a href="mailto:echomatelabs@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0B0F19?style=for-the-badge&logo=gmail&logoColor=F43F5E" alt="Email" />
   </a>
   <a href="https://wa.me/917874686164?text=Hi%20Sandeep,%20saw%20your%20profile%20and%20wanted%20to%20connect!" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-0B0F19?style=for-the-badge&logo=whatsapp&logoColor=4ADE80" alt="WhatsApp" />
   </a>
 </div>
 
@@ -63,7 +59,7 @@ I bridge **10+ years of 24×7 digital operations leadership** with **hands-on fu
 
 - **Storefront:** Custom Shopify OS 2.0 themes with zero-dependency Liquid, CSS3, & vanilla JS.
 - **Multi-Vendor Portal:** Custom Seller Portal backed by Supabase Edge Functions & HMAC-SHA256 signing.
-- **Mobile App:** Cross-platform FlutterFlow + Dart app on Google Play with native Shopify OAuth 2.0 PKCE.
+- **Mobile App:** Cross-platform FlutterFlow + Dart app live on **[Google Play](https://play.google.com/store/apps/details?id=com.hivemart.app)** with native Shopify OAuth 2.0 PKCE.
 - **Automation:** Python + GraphQL pipelines managing 7,000+ SKUs & Zoho Books GST accounting sync.
 
 <br/>
@@ -71,10 +67,31 @@ I bridge **10+ years of 24×7 digital operations leadership** with **hands-on fu
 ### 🎙️ Project EchoMate (Echomate Labs)
 > **Founder & AI Systems Builder**
 
-- **Voice-First AI:** Context-aware English fluency & confidence coaching with browser & mobile sandboxes.
+- **Voice-First AI:** Context-aware English fluency & confidence coaching — **[Try the Live Browser Demo](https://sandeepsingh-tech.github.io/echomate.html#live-demo)**.
 - **Multi-LLM Router:** Shared Supabase Edge Function cascading across Gemini, Groq, Mistral, xAI, & Cloudflare AI.
-- **Episodic Memory:** Dual-tier PostgreSQL memory distillation & server-driven Living Stories engine.
+- **Episodic Memory:** Dual-tier PostgreSQL memory distillation & server-driven **[Living Stories Engine](https://sandeepsingh-tech.github.io/echomate-living-stories.html)**.
 - **Scenario Studio:** Dynamic roleplay escalation, document deep-dives, and answer coaching.
+
+---
+
+## 🔗 Live Links
+
+### 🌐 Portfolios & Hubs
+- **[Developer Portfolio](https://sandeepsingh-tech.github.io/)** — Full background, systems architecture, and contact hub.
+- **[Echomate Labs](https://echomatelabs.github.io/)** — AI voice systems, products, and interactive experiments.
+- **[Project Showcase](https://sandeepsingh-tech.github.io/showcase.html)** — Curated showcase of deployed builds and tools.
+
+### 🛒 E-Commerce Proof & Solutions
+- **[Hivemart Android App (Google Play)](https://play.google.com/store/apps/details?id=com.hivemart.app)** — Live production FlutterFlow + Shopify mobile shopping app.
+- **[E-Commerce Architecture & Solutions](https://echomatelabs.github.io/ecommerce/)** — Shopify OS 2.0, multi-vendor portals, and automation services.
+
+### 🎙️ Interactive AI Demos
+- **[EchoMate Live Voice Demo](https://sandeepsingh-tech.github.io/echomate.html#live-demo)** — Test the inline browser voice coaching sandbox directly.
+- **[EchoMate Living Stories](https://sandeepsingh-tech.github.io/echomate-living-stories.html)** — Preview the server-driven interactive AI narrative engine.
+
+### 📝 Writing & Devlogs
+- **[Technical Articles](https://sandeepsingh-tech.github.io/articles.html)** — Deep dives on backend architecture, Shopify, and AI systems.
+- **[Iron Train Devlog](https://sandeepsingh-tech.github.io/iron-train-devlog.html)** — Development log and behind-the-scenes build notes.
 
 ---
 
@@ -82,42 +99,15 @@ I bridge **10+ years of 24×7 digital operations leadership** with **hands-on fu
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Liquid](https://img.shields.io/badge/Shopify%20Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
-| **Frontend & Mobile** | ![FlutterFlow](https://img.shields.io/badge/FlutterFlow-4B39EF?style=flat-square&logo=flutter&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| **Backend & Cloud** | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Deno](https://img.shields.io/badge/Deno%20Edge-000000?style=flat-square&logo=deno&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Cloudflare](https://img.shields.io/badge/Cloudflare%20AI-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
-| **E-Commerce & AI** | ![Shopify](https://img.shields.io/badge/Shopify%20GraphQL-95BF47?style=flat-square&logo=shopify&logoColor=white) ![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Zoho](https://img.shields.io/badge/Zoho%20Books-C8202B?style=flat-square&logo=zoho&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0B0F19?style=flat-square&logo=python&logoColor=00F5D4) ![TypeScript](https://img.shields.io/badge/TypeScript-0B0F19?style=flat-square&logo=typescript&logoColor=38BDF8) ![JavaScript](https://img.shields.io/badge/JavaScript-0B0F19?style=flat-square&logo=javascript&logoColor=FDE047) ![Dart](https://img.shields.io/badge/Dart-0B0F19?style=flat-square&logo=dart&logoColor=22D3EE) ![SQL](https://img.shields.io/badge/SQL-0B0F19?style=flat-square&logo=postgresql&logoColor=A78BFA) ![Liquid](https://img.shields.io/badge/Shopify%20Liquid-0B0F19?style=flat-square&logo=shopify&logoColor=4ADE80) ![C#](https://img.shields.io/badge/C%23-0B0F19?style=flat-square&logo=csharp&logoColor=E879F9) |
+| **Frontend & Mobile** | ![FlutterFlow](https://img.shields.io/badge/FlutterFlow-0B0F19?style=flat-square&logo=flutter&logoColor=38BDF8) ![HTML5](https://img.shields.io/badge/HTML5-0B0F19?style=flat-square&logo=html5&logoColor=FB7185) ![CSS3](https://img.shields.io/badge/CSS3-0B0F19?style=flat-square&logo=css3&logoColor=60A5FA) ![React](https://img.shields.io/badge/React-0B0F19?style=flat-square&logo=react&logoColor=00F5D4) |
+| **Backend & Cloud** | ![Supabase](https://img.shields.io/badge/Supabase-0B0F19?style=flat-square&logo=supabase&logoColor=34D399) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0F19?style=flat-square&logo=postgresql&logoColor=818CF8) ![Deno](https://img.shields.io/badge/Deno%20Edge-0B0F19?style=flat-square&logo=deno&logoColor=F472B6) ![Firebase](https://img.shields.io/badge/Firebase-0B0F19?style=flat-square&logo=firebase&logoColor=FBBF24) ![Cloudflare](https://img.shields.io/badge/Cloudflare%20AI-0B0F19?style=flat-square&logo=cloudflare&logoColor=FB923C) |
+| **E-Commerce & AI** | ![Shopify](https://img.shields.io/badge/Shopify%20GraphQL-0B0F19?style=flat-square&logo=shopify&logoColor=A3E635) ![Gemini](https://img.shields.io/badge/Google%20Gemini-0B0F19?style=flat-square&logo=googlegemini&logoColor=C084FC) ![Zoho](https://img.shields.io/badge/Zoho%20Books-0B0F19?style=flat-square&logo=zoho&logoColor=F43F5E) ![Unity](https://img.shields.io/badge/Unity-0B0F19?style=flat-square&logo=unity&logoColor=E2E8F0) |
 
 ---
 
-## 📦 Open Source Toolkit
-
-<details>
-<summary><strong>Click to explore my Shopify & FlutterFlow developer tools</strong></summary>
-<br/>
-
-- **[`shopify-catalog-inventory-toolkit`](https://github.com/sandeepsingh-tech/shopify-catalog-inventory-toolkit)** — High-speed GraphQL automation for SKU batch sync, zero-stock auto-archiving, and duplicate SKU resolution.
-- **[`shopify-flutterflow-oauth-guide`](https://github.com/sandeepsingh-tech/shopify-flutterflow-oauth-guide)** — Step-by-step reference for implementing native mobile OAuth 2.0 PKCE with Shopify's Customer Account API in FlutterFlow.
-- **[`shopify-headless-google-forms`](https://github.com/sandeepsingh-tech/shopify-headless-google-forms)** — Sync custom Shopify Liquid forms directly to Google Sheets with zero paid apps.
-- **[`shopify-to-flutterflow-variant-selector`](https://github.com/sandeepsingh-tech/shopify-to-flutterflow-variant-selector)** — Production-ready FlutterFlow template for Shopify Storefront API with dynamic multi-variant matching.
-
-</details>
-
----
-
-## 📊 GitHub Analytics
-
 <div align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sandeepsingh-tech&theme=tokyonight" alt="Sandeep's GitHub Stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sandeepsingh-tech&theme=tokyonight" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=sandeepsingh-tech&theme=tokyonight&hide_border=true&background=0F172A" alt="GitHub Streak" />
-</div>
-
-
-
-<!-- Footer Banner -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E293B,100:0F172A&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:7C3AED,100:EC4899&height=4&section=footer" width="100%" />
+  <br/>
+  <sub>⚡ Built with precision in Surat, India · Open to systems architecture & AI collaborations</sub>
 </div>
